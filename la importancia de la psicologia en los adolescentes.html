@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Psicología en los Adolescentes</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f6f8;
+        color: #333;
+    }
+
+    header{
+        background-color: #6a8caf;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav{
+        background-color: #4a6fa5;
+        padding: 10px;
+        text-align: center;
+    }
+
+    nav button{
+        background: none;
+        border: none;
+        color: white;
+        font-size: 16px;
+        margin: 10px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    nav button:hover{
+        text-decoration: underline;
+    }
+
+    .seccion{
+        display: none;
+        padding: 40px;
+        max-width: 900px;
+        margin: 20px auto;
+        background-color: white;
+        border-radius: 10px;
+    }
+
+    .seccion img{
+        width: 100%;
+        max-width: 600px;
+        display: block;
+        margin: 20px auto;
+        border-radius: 10px;
+    }
+
+    footer{
+        background-color: #6a8caf;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+    }
+
+    h2{
+        color: #4a6fa5;
+    }
+</style>
+
+<script>
+    function mostrarSeccion(id){
+        let secciones = document.getElementsByClassName("seccion");
+        for(let i=0; i<secciones.length; i++){
+            secciones[i].style.display = "none";
+        }
+        document.getElementById(id).style.display = "block";
+    }
+</script>
+</head>
+
+<body onload="mostrarSeccion('inicio')">
+
+<header>
+    <h1>Psicología en los Adolescentes</h1>
+    <p>Comprender, apoyar y acompañar el desarrollo emocional</p>
+</header>
+
+<nav>
+    <button onclick="mostrarSeccion('inicio')">Inicio</button>
+    <button onclick="mostrarSeccion('importancia')">Importancia</button>
+    <button onclick="mostrarSeccion('ayudar')">Cómo ayudar</button>
+    <button onclick="mostrarSeccion('tratar')">Cómo tratar</button>
+    <button onclick="mostrarSeccion('entender')">Cómo entenderlos</button>
+</nav>
+
+<!-- INICIO -->
+<div id="inicio" class="seccion">
+    <h2>Inicio</h2>
+    <p>
+        La adolescencia es una etapa fundamental del desarrollo humano en la que se
+        presentan importantes cambios físicos, emocionales, sociales y psicológicos.
+        Durante este periodo, los adolescentes comienzan a construir su identidad,
+        desarrollar su personalidad y fortalecer su autonomía.
+    </p>
+    <p>
+        La psicología en los adolescentes tiene como objetivo comprender estos cambios,
+        orientar su desarrollo emocional y prevenir problemas que puedan afectar su
+        bienestar mental y su relación con la familia, la escuela y la sociedad.
+    </p>
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+</div>
+
+<!-- IMPORTANCIA -->
+<div id="importancia" class="seccion">
+    <h2>Importancia de la Psicología en los Adolescentes</h2>
+    <p>
+        La psicología es muy importante en la adolescencia porque permite identificar,
+        prevenir y tratar dificultades emocionales como el estrés, la ansiedad,
+        los problemas de autoestima y los conflictos sociales.
+    </p>
+    <p>
+        Además, contribuye al desarrollo de habilidades emocionales, mejora la toma
+        de decisiones y fortalece la capacidad de afrontar situaciones difíciles,
+        favoreciendo una vida saludable y equilibrada.
+    </p>
+    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+</div>
+
+<!-- AYUDAR -->
+<div id="ayudar" class="seccion">
+    <h2>Cómo Ayudar a los Adolescentes</h2>
+    <p>
+        Ayudar a los adolescentes implica brindar apoyo emocional, comprensión y respeto.
+        Es fundamental escucharlos sin juzgar, validar sus emociones y demostrar interés
+        por lo que sienten y piensan.
+    </p>
+    <p>
+        También es importante fomentar la comunicación abierta, acompañarlos en sus
+        decisiones y, cuando sea necesario, orientarlos a buscar apoyo profesional
+        para cuidar su salud mental.
+    </p>
+    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e">
+</div>
+
+<!-- TRATAR -->
+<div id="tratar" class="seccion">
+    <h2>Cómo Tratar a los Adolescentes</h2>
+    <p>
+        El trato hacia los adolescentes debe basarse en el respeto, la empatía y la paciencia.
+        Reconocer su necesidad de independencia sin dejar de brindar orientación es esencial
+        para su desarrollo emocional.
+    </p>
+    <p>
+        Establecer normas claras, dialogar de manera asertiva y mantener una relación de
+        confianza ayuda a fortalecer los vínculos familiares y sociales.
+    </p>
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+</div>
+
+<!-- ENTENDER -->
+<div id="entender" class="seccion">
+    <h2>Cómo Entender Mejor a los Adolescentes</h2>
+    <p>
+        Entender a los adolescentes requiere comprender que están atravesando una etapa
+        de cambios constantes. Muchas de sus actitudes se relacionan con la búsqueda de
+        identidad, aceptación y autonomía.
+    </p>
+    <p>
+        Escuchar activamente, respetar sus opiniones y mostrar apoyo fortalece la confianza
+        y permite una mejor comunicación, contribuyendo a su bienestar emocional.
+    </p>
+    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac">
+</div>
+
+<footer>
+    <p>Proyecto educativo | Psicología en los adolescentes</p>
+</footer>
+
+</body>
+</html>
